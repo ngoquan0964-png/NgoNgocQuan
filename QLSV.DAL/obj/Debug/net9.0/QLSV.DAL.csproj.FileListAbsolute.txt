@@ -1,0 +1,15 @@
+D:\C#winform\QLSV-WinForms\QLSV.DAL\bin\Debug\net9.0\QLSV.DAL.deps.json
+D:\C#winform\QLSV-WinForms\QLSV.DAL\bin\Debug\net9.0\QLSV.DAL.dll
+D:\C#winform\QLSV-WinForms\QLSV.DAL\bin\Debug\net9.0\QLSV.DAL.pdb
+D:\C#winform\QLSV-WinForms\QLSV.DAL\bin\Debug\net9.0\QLSV.DTO.dll
+D:\C#winform\QLSV-WinForms\QLSV.DAL\bin\Debug\net9.0\QLSV.DTO.pdb
+D:\C#winform\QLSV-WinForms\QLSV.DAL\obj\Debug\net9.0\QLSV.DAL.csproj.AssemblyReference.cache
+D:\C#winform\QLSV-WinForms\QLSV.DAL\obj\Debug\net9.0\QLSV.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#winform\QLSV-WinForms\QLSV.DAL\obj\Debug\net9.0\QLSV.DAL.AssemblyInfoInputs.cache
+D:\C#winform\QLSV-WinForms\QLSV.DAL\obj\Debug\net9.0\QLSV.DAL.AssemblyInfo.cs
+D:\C#winform\QLSV-WinForms\QLSV.DAL\obj\Debug\net9.0\QLSV.DAL.csproj.CoreCompileInputs.cache
+D:\C#winform\QLSV-WinForms\QLSV.DAL\obj\Debug\net9.0\QLSV.DAL.csproj.Up2Date
+D:\C#winform\QLSV-WinForms\QLSV.DAL\obj\Debug\net9.0\QLSV.DAL.dll
+D:\C#winform\QLSV-WinForms\QLSV.DAL\obj\Debug\net9.0\refint\QLSV.DAL.dll
+D:\C#winform\QLSV-WinForms\QLSV.DAL\obj\Debug\net9.0\QLSV.DAL.pdb
+D:\C#winform\QLSV-WinForms\QLSV.DAL\obj\Debug\net9.0\ref\QLSV.DAL.dll

@@ -1,0 +1,11 @@
+D:\C#winform\QLSV-WinForms\QLSV.DTO\bin\Release\net9.0\QLSV.DTO.deps.json
+D:\C#winform\QLSV-WinForms\QLSV.DTO\bin\Release\net9.0\QLSV.DTO.dll
+D:\C#winform\QLSV-WinForms\QLSV.DTO\bin\Release\net9.0\QLSV.DTO.pdb
+D:\C#winform\QLSV-WinForms\QLSV.DTO\obj\Release\net9.0\QLSV.DTO.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#winform\QLSV-WinForms\QLSV.DTO\obj\Release\net9.0\QLSV.DTO.AssemblyInfoInputs.cache
+D:\C#winform\QLSV-WinForms\QLSV.DTO\obj\Release\net9.0\QLSV.DTO.AssemblyInfo.cs
+D:\C#winform\QLSV-WinForms\QLSV.DTO\obj\Release\net9.0\QLSV.DTO.csproj.CoreCompileInputs.cache
+D:\C#winform\QLSV-WinForms\QLSV.DTO\obj\Release\net9.0\QLSV.DTO.dll
+D:\C#winform\QLSV-WinForms\QLSV.DTO\obj\Release\net9.0\refint\QLSV.DTO.dll
+D:\C#winform\QLSV-WinForms\QLSV.DTO\obj\Release\net9.0\QLSV.DTO.pdb
+D:\C#winform\QLSV-WinForms\QLSV.DTO\obj\Release\net9.0\ref\QLSV.DTO.dll

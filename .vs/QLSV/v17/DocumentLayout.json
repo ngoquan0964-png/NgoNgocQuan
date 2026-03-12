@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#winform\\QLSV-WinForms\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB537E0-7C45-4134-A1D7-41B383666B2C}|QLSV.UI\\QLSV.UI.csproj|d:\\c#winform\\qlsv-winforms\\qlsv.ui\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB537E0-7C45-4134-A1D7-41B383666B2C}|QLSV.UI\\QLSV.UI.csproj|solutionrelative:qlsv.ui\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB537E0-7C45-4134-A1D7-41B383666B2C}|QLSV.UI\\QLSV.UI.csproj|D:\\C#winform\\QLSV-WinForms\\qlsv.ui\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2DB537E0-7C45-4134-A1D7-41B383666B2C}|QLSV.UI\\QLSV.UI.csproj|solutionrelative:qlsv.ui\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB537E0-7C45-4134-A1D7-41B383666B2C}|QLSV.UI\\QLSV.UI.csproj|d:\\c#winform\\qlsv-winforms\\qlsv.ui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2DB537E0-7C45-4134-A1D7-41B383666B2C}|QLSV.UI\\QLSV.UI.csproj|solutionrelative:qlsv.ui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB537E0-7C45-4134-A1D7-41B383666B2C}|QLSV.UI\\QLSV.UI.csproj|d:\\c#winform\\qlsv-winforms\\qlsv.ui\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2DB537E0-7C45-4134-A1D7-41B383666B2C}|QLSV.UI\\QLSV.UI.csproj|solutionrelative:qlsv.ui\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB537E0-7C45-4134-A1D7-41B383666B2C}|QLSV.UI\\QLSV.UI.csproj|d:\\c#winform\\qlsv-winforms\\qlsv.ui\\frmlogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB537E0-7C45-4134-A1D7-41B383666B2C}|QLSV.UI\\QLSV.UI.csproj|solutionrelative:qlsv.ui\\frmlogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB537E0-7C45-4134-A1D7-41B383666B2C}|QLSV.UI\\QLSV.UI.csproj|d:\\c#winform\\qlsv-winforms\\qlsv.ui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB537E0-7C45-4134-A1D7-41B383666B2C}|QLSV.UI\\QLSV.UI.csproj|solutionrelative:qlsv.ui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\C#winform\\QLSV-WinForms\\QLSV.UI\\App.config",
+              "RelativeDocumentMoniker": "QLSV.UI\\App.config",
+              "ToolTip": "D:\\C#winform\\QLSV-WinForms\\QLSV.UI\\App.config",
+              "RelativeToolTip": "QLSV.UI\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-12T09:55:35.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmLogin.Designer.cs",
+              "DocumentMoniker": "D:\\C#winform\\QLSV-WinForms\\QLSV.UI\\FrmLogin.Designer.cs",
+              "RelativeDocumentMoniker": "QLSV.UI\\FrmLogin.Designer.cs",
+              "ToolTip": "D:\\C#winform\\QLSV-WinForms\\QLSV.UI\\FrmLogin.Designer.cs",
+              "RelativeToolTip": "QLSV.UI\\FrmLogin.Designer.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T09:46:31.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmLogin.cs [Design]",
+              "DocumentMoniker": "D:\\C#winform\\QLSV-WinForms\\QLSV.UI\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "QLSV.UI\\FrmLogin.cs",
+              "ToolTip": "D:\\C#winform\\QLSV-WinForms\\QLSV.UI\\FrmLogin.cs [Design]",
+              "RelativeToolTip": "QLSV.UI\\FrmLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T09:45:53.788Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmMain.cs [Design]",
+              "DocumentMoniker": "D:\\C#winform\\QLSV-WinForms\\QLSV.UI\\FrmMain.cs",
+              "RelativeDocumentMoniker": "QLSV.UI\\FrmMain.cs",
+              "ToolTip": "D:\\C#winform\\QLSV-WinForms\\QLSV.UI\\FrmMain.cs [Design]",
+              "RelativeToolTip": "QLSV.UI\\FrmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T09:45:43.853Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmMain.cs",
+              "DocumentMoniker": "D:\\C#winform\\QLSV-WinForms\\QLSV.UI\\FrmMain.cs",
+              "RelativeDocumentMoniker": "QLSV.UI\\FrmMain.cs",
+              "ToolTip": "D:\\C#winform\\QLSV-WinForms\\QLSV.UI\\FrmMain.cs",
+              "RelativeToolTip": "QLSV.UI\\FrmMain.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T09:45:37.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmLogin.cs",
+              "DocumentMoniker": "D:\\C#winform\\QLSV-WinForms\\QLSV.UI\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "QLSV.UI\\FrmLogin.cs",
+              "ToolTip": "D:\\C#winform\\QLSV-WinForms\\QLSV.UI\\FrmLogin.cs",
+              "RelativeToolTip": "QLSV.UI\\FrmLogin.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA3wCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T09:45:27.272Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

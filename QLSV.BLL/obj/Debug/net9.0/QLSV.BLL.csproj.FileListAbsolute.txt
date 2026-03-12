@@ -1,0 +1,17 @@
+D:\C#winform\QLSV-WinForms\QLSV.BLL\bin\Debug\net9.0\QLSV.BLL.deps.json
+D:\C#winform\QLSV-WinForms\QLSV.BLL\bin\Debug\net9.0\QLSV.BLL.dll
+D:\C#winform\QLSV-WinForms\QLSV.BLL\bin\Debug\net9.0\QLSV.BLL.pdb
+D:\C#winform\QLSV-WinForms\QLSV.BLL\bin\Debug\net9.0\QLSV.DAL.dll
+D:\C#winform\QLSV-WinForms\QLSV.BLL\bin\Debug\net9.0\QLSV.DTO.dll
+D:\C#winform\QLSV-WinForms\QLSV.BLL\bin\Debug\net9.0\QLSV.DAL.pdb
+D:\C#winform\QLSV-WinForms\QLSV.BLL\bin\Debug\net9.0\QLSV.DTO.pdb
+D:\C#winform\QLSV-WinForms\QLSV.BLL\obj\Debug\net9.0\QLSV.BLL.csproj.AssemblyReference.cache
+D:\C#winform\QLSV-WinForms\QLSV.BLL\obj\Debug\net9.0\QLSV.BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#winform\QLSV-WinForms\QLSV.BLL\obj\Debug\net9.0\QLSV.BLL.AssemblyInfoInputs.cache
+D:\C#winform\QLSV-WinForms\QLSV.BLL\obj\Debug\net9.0\QLSV.BLL.AssemblyInfo.cs
+D:\C#winform\QLSV-WinForms\QLSV.BLL\obj\Debug\net9.0\QLSV.BLL.csproj.CoreCompileInputs.cache
+D:\C#winform\QLSV-WinForms\QLSV.BLL\obj\Debug\net9.0\QLSV.BLL.csproj.Up2Date
+D:\C#winform\QLSV-WinForms\QLSV.BLL\obj\Debug\net9.0\QLSV.BLL.dll
+D:\C#winform\QLSV-WinForms\QLSV.BLL\obj\Debug\net9.0\refint\QLSV.BLL.dll
+D:\C#winform\QLSV-WinForms\QLSV.BLL\obj\Debug\net9.0\QLSV.BLL.pdb
+D:\C#winform\QLSV-WinForms\QLSV.BLL\obj\Debug\net9.0\ref\QLSV.BLL.dll
